@@ -1,4 +1,4 @@
-name: Build HolaByAJ APK
+name: Build HolaAJ APK
 
 on:
   workflow_dispatch:
