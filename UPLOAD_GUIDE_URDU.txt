@@ -1,0 +1,14 @@
+HolaByAJ — bilkul naya project upload karne ka tareeqa
+
+1) GitHub par nayi repository banao: HolaByAJ
+2) README initialize mat karna; repository khaali rehne do.
+3) Is ZIP ko phone/computer par Extract karo.
+4) Extracted folder ke andar app aur .github folders, aur build.gradle.kts, settings.gradle.kts, gradle.properties files honi chahiye.
+5) In sab ko repository ke ROOT mein upload karo. ZIP ko single file ki tarah upload mat karna.
+6) .github/workflows/android.yml ka folder path bilkul same rehna chahiye.
+7) Commit changes to main.
+8) Actions > Build HolaByAJ APK > Run workflow.
+9) Green check ke baad artifact HolaByAJ-APK download karo.
+10) Artifact extract karke HolaByAJ-debug.apk install karo.
+
+Zaroori: Is project mein purana HolaStep-Cloud-Build.zip ya purana build workflow use nahi hota.
